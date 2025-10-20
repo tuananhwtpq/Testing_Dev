@@ -46,7 +46,7 @@ class MainActivity : AppCompatActivity() {
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
 
-        binding.btnAdsInterstital.setOnClickListener { navigateToActivity(AdInterstitalActivity()) }
+        binding.btnAdsInterstital.setOnClickListener { navigateToActivity(AdsInterstitalActivity()) }
         binding.btnAdsBanner.setOnClickListener { navigateToActivity(AdBannerActivity()) }
         binding.btnAdsNative.setOnClickListener { navigateToActivity(AdsNativeActivity()) }
 
