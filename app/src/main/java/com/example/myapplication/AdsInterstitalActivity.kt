@@ -19,7 +19,7 @@ class AdsInterstitalActivity : AppCompatActivity() {
 
     companion object {
         const val AD_UNIT_ID = "ca-app-pub-3940256099942544/1033173712"
-        private val TAG = "Tuan Anh"
+        private val TAG = "Tuan Anh Inter"
     }
 
     private lateinit var binding: ActivityAdsInterstitalBinding
@@ -42,6 +42,7 @@ class AdsInterstitalActivity : AppCompatActivity() {
 
         val adRequest = AdRequest.Builder().build()
         binding.btnLoadAds.isEnabled = false
+        binding.btnLoadAds.text = "Ads is loading..."
 
         InterstitialAd.load(
             this,
@@ -52,6 +53,7 @@ class AdsInterstitalActivity : AppCompatActivity() {
                     Log.d(TAG, "Ad load success")
                     interstitialAs = ad
                     binding.btnLoadAds.isEnabled = true
+                    binding.btnLoadAds.text = "Ads load successed. Please try"
                     setFullScreenCallBack()
                 }
 
@@ -70,6 +72,7 @@ class AdsInterstitalActivity : AppCompatActivity() {
 
             override fun onAdClicked() {
                 super.onAdClicked()
+                Log.d(TAG, "Ads clicked")
             }
 
             override fun onAdDismissedFullScreenContent() {
@@ -78,16 +81,19 @@ class AdsInterstitalActivity : AppCompatActivity() {
             }
 
             override fun onAdFailedToShowFullScreenContent(p0: AdError) {
-                Log.d(TAG, " Load add fullscreen fail")
+                Log.d(TAG, " Load ads fullscreen fail")
                 interstitialAs = null
             }
 
             override fun onAdImpression() {
                 super.onAdImpression()
+                Log.d(TAG, "Ads on impression")
             }
 
             override fun onAdShowedFullScreenContent() {
                 super.onAdShowedFullScreenContent()
+
+                Log.d(TAG, "Ads show full Screen successed")
             }
         }
     }

@@ -14,6 +14,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.MyApplication">
         <activity
+            android:name=".RewardAdActivity"
+            android:exported="false" />
+        <activity
             android:name=".AdNativeActivity"
             android:exported="false" />
         <activity

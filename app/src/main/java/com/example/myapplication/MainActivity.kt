@@ -49,6 +49,7 @@ class MainActivity : AppCompatActivity() {
         binding.btnAdsInterstital.setOnClickListener { navigateToActivity(AdsInterstitalActivity()) }
         binding.btnAdsBanner.setOnClickListener { navigateToActivity(AdBannerActivity()) }
         binding.btnAdsNative.setOnClickListener { navigateToActivity(AdsNativeActivity()) }
+        binding.btnAdsRewarded.setOnClickListener { navigateToActivity(RewardAdActivity()) }
 
     }
 
